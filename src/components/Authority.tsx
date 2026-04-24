@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Leaf, Zap, Moon, Heart, Sparkles } from 'lucide-react';
+import { Leaf, Zap, Heart, Sparkles } from 'lucide-react';
 
 const Authority: React.FC = () => {
   const pillars = [
