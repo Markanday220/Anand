@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --luxury-charcoal: #121212;
+    --luxury-gold: #D4AF37;
+    --luxury-offwhite: #F5F5F7;
+  }
+
+  body {
+    @apply bg-white text-luxury-charcoal antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-medium tracking-tight;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+  
+  .luxury-button {
+    @apply px-8 py-4 bg-luxury-charcoal text-white rounded-full font-medium transition-all duration-300 hover:scale-105 hover:bg-luxury-charcoal/90 shadow-lg active:scale-95;
+  }
+
+  .luxury-button-outline {
+    @apply px-8 py-4 border-2 border-luxury-charcoal text-luxury-charcoal rounded-full font-medium transition-all duration-300 hover:bg-luxury-charcoal hover:text-white active:scale-95;
+  }
+
+  .section-padding {
+    @apply py-24 px-6 md:px-12 lg:px-24;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-luxury-charcoal to-luxury-charcoal/70;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-luxury-offwhite;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-luxury-charcoal/20 rounded-full hover:bg-luxury-charcoal/40 transition-colors;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
